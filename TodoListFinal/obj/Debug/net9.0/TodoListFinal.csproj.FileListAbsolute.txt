@@ -1,0 +1,14 @@
+/Users/carlosdiaz/Documents/C# Projects MasterClass/TodoListFinal/TodoListFinal/bin/Debug/net9.0/TodoListFinal
+/Users/carlosdiaz/Documents/C# Projects MasterClass/TodoListFinal/TodoListFinal/bin/Debug/net9.0/TodoListFinal.deps.json
+/Users/carlosdiaz/Documents/C# Projects MasterClass/TodoListFinal/TodoListFinal/bin/Debug/net9.0/TodoListFinal.runtimeconfig.json
+/Users/carlosdiaz/Documents/C# Projects MasterClass/TodoListFinal/TodoListFinal/bin/Debug/net9.0/TodoListFinal.dll
+/Users/carlosdiaz/Documents/C# Projects MasterClass/TodoListFinal/TodoListFinal/bin/Debug/net9.0/TodoListFinal.pdb
+/Users/carlosdiaz/Documents/C# Projects MasterClass/TodoListFinal/TodoListFinal/obj/Debug/net9.0/TodoListFinal.GeneratedMSBuildEditorConfig.editorconfig
+/Users/carlosdiaz/Documents/C# Projects MasterClass/TodoListFinal/TodoListFinal/obj/Debug/net9.0/TodoListFinal.AssemblyInfoInputs.cache
+/Users/carlosdiaz/Documents/C# Projects MasterClass/TodoListFinal/TodoListFinal/obj/Debug/net9.0/TodoListFinal.AssemblyInfo.cs
+/Users/carlosdiaz/Documents/C# Projects MasterClass/TodoListFinal/TodoListFinal/obj/Debug/net9.0/TodoListFinal.csproj.CoreCompileInputs.cache
+/Users/carlosdiaz/Documents/C# Projects MasterClass/TodoListFinal/TodoListFinal/obj/Debug/net9.0/TodoListFinal.dll
+/Users/carlosdiaz/Documents/C# Projects MasterClass/TodoListFinal/TodoListFinal/obj/Debug/net9.0/refint/TodoListFinal.dll
+/Users/carlosdiaz/Documents/C# Projects MasterClass/TodoListFinal/TodoListFinal/obj/Debug/net9.0/TodoListFinal.pdb
+/Users/carlosdiaz/Documents/C# Projects MasterClass/TodoListFinal/TodoListFinal/obj/Debug/net9.0/TodoListFinal.genruntimeconfig.cache
+/Users/carlosdiaz/Documents/C# Projects MasterClass/TodoListFinal/TodoListFinal/obj/Debug/net9.0/ref/TodoListFinal.dll
